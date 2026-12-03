@@ -11,6 +11,7 @@ on:
   schedule:
     - cron: '53 2,8,14,20 * * *'
     - cron: '8,23,53 3,9,15,21 * * *'
+    - cron: '27,57 * 3-5 12 *'
 
 permissions:
   contents: write
