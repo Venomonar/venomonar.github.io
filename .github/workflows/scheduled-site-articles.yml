@@ -6,13 +6,11 @@ on:
     paths:
       - '.github/workflows/scheduled-site-articles.yml'
       - '.github/publish-site.py'
-      - '.github/site-publications.json'
+      - '.github/site-releases.json'
   workflow_dispatch:
   schedule:
-    - cron: '0 3,6 27 11 *'
-    - cron: '7,17,32,47 3,6 27 11 *'
-    - cron: '17 4-5,7-23 27 11 *'
-    - cron: '17 1,4,7 28 11 *'
+    - cron: '53 2,8,14,20 * * *'
+    - cron: '8,23,53 3,9,15,21 * * *'
 
 permissions:
   contents: write
@@ -25,7 +23,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v6
         with:

@@ -11,6 +11,7 @@ from xml.etree import ElementTree
 
 SITE = "https://venomonar.github.io"
 ENCODED = "{http://purl.org/rss/1.0/modules/content/}encoded"
+MAX_RELEASE_WAIT_SECONDS = 600
 
 
 def git(*args):
@@ -30,7 +31,7 @@ def due_articles(articles, now):
     return due
 
 
-def activate(articles):
+def activate(articles, branch):
     added = []
     for article in articles:
         slug = article["slug"]
@@ -45,6 +46,8 @@ def activate(articles):
             if git("hash-object", path) != expected:
                 raise RuntimeError(f"The site changed before the release of {slug}: {path}")
 
+        if not added:
+            git("fetch", "--no-tags", "origin", f"refs/heads/{branch}")
         paths = ("index.html", "rss.xml", page, cover)
         git("restore", f"--source={article['snapshot']}", "--staged", "--worktree", "--", *paths)
         for path in paths:
@@ -80,19 +83,33 @@ def check_publication(slugs):
 
 
 def main():
-    queue = json.loads(Path(".github/site-publications.json").read_text(encoding="utf-8"))
-    articles = due_articles(queue["articles"], datetime.now(timezone.utc))
-    event = os.environ["GITHUB_EVENT_NAME"]
-    if event == "schedule" and not articles:
+    queue = json.loads(Path(".github/site-releases.json").read_text(encoding="utf-8"))
+    queued = queue["articles"]
+    if not queued:
         return
 
-    git("fetch", "--no-tags", "origin", f"refs/heads/{queue['branch']}")
-    if event == "push" or not articles:
-        for slug in activate(queue["articles"]):
+    event = os.environ["GITHUB_EVENT_NAME"]
+    branch = queue["branch"]
+    if event == "push":
+        for slug in activate(queued, branch):
             print(f"Validated queued site files: {slug}")
         return
 
-    released = activate(articles)
+    now = datetime.now(timezone.utc)
+    if event == "schedule":
+        releases = (datetime.fromisoformat(article["at"]) for article in queued)
+        next_release = min((release for release in releases if release > now), default=None)
+        if next_release is not None:
+            wait_seconds = (next_release - now).total_seconds()
+            if wait_seconds <= MAX_RELEASE_WAIT_SECONDS:
+                time.sleep(wait_seconds)
+                now = datetime.now(timezone.utc)
+
+    articles = due_articles(queued, now)
+    if not articles:
+        return
+
+    released = activate(articles, branch)
     slugs = [article["slug"] for article in articles]
     if released:
         git("config", "user.name", "github-actions[bot]")
