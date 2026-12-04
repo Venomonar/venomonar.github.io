@@ -1,0 +1,26 @@
+{
+  "main": "585d1315718b8cb63ce942cbaae35eda2698131b",
+  "queue": "006cc657b2044bb1ac7a97a88aff9d5ff816086a",
+  "snapshots": [
+    {
+      "slug": "repair-quote",
+      "snapshot": "94b43c5f4235741b9b38fe588a1403688c2d758b"
+    },
+    {
+      "slug": "metro-ear-pressure",
+      "snapshot": "89662b423ae5b8c08a34d767f7506eb30b471314"
+    },
+    {
+      "slug": "uk-energy-cap",
+      "snapshot": "d8b86370625a144c810a7fbcbceb50f64d537b43"
+    },
+    {
+      "slug": "apartment-bill",
+      "snapshot": "cb107b39f86549411ad961e05e9a2c958d822874"
+    },
+    {
+      "slug": "airplane-tomato",
+      "snapshot": "006cc657b2044bb1ac7a97a88aff9d5ff816086a"
+    }
+  ]
+}
