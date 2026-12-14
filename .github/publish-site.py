@@ -1,4 +1,5 @@
 import json
+import lzma
 import os
 import subprocess
 import time
@@ -48,9 +49,16 @@ def activate(articles, branch):
 
         if not added:
             git("fetch", "--no-tags", "origin", f"refs/heads/{branch}")
-        paths = ("index.html", "rss.xml", page, cover)
+        paths = list(article["files"])
+        if article.get("bundle"):
+            bundle = subprocess.check_output(["git", "show", f"{article['snapshot']}:{article['bundle']}"])
+            edition = json.loads(lzma.decompress(bundle))[slug]
+            for name in ("index.html", "rss.xml"):
+                Path(name).write_bytes(edition[name].encode("utf-8"))
+                paths.remove(name)
+            git("add", "--", "index.html", "rss.xml")
         git("restore", f"--source={article['snapshot']}", "--staged", "--worktree", "--", *paths)
-        for path in paths:
+        for path in article["files"]:
             if git("hash-object", path) != article["files"][path]:
                 raise RuntimeError(f"Incorrect release content: {path}")
         added.append(slug)
@@ -110,7 +118,7 @@ def main():
         return
 
     released = activate(articles, branch)
-    slugs = [article["slug"] for article in articles]
+    slugs = released or [articles[-1]["slug"]]
     if released:
         git("config", "user.name", "github-actions[bot]")
         git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
