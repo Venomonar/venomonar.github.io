@@ -11,7 +11,7 @@ on:
   schedule:
     - cron: '53 2,8,14,20 * * *'
     - cron: '8,23,53 3,9,15,21 * * *'
-    - cron: '27,57 * 3-5 12 *'
+    - cron: '17,47 16-23 14 12 *'
 
 permissions:
   contents: write
@@ -31,5 +31,26 @@ jobs:
           ref: main
       - name: Publish articles and refresh Pages
         env:
+          RELEASE_APPROVED: "yes"
           GH_TOKEN: ${{ github.token }}
         run: python3 .github/publish-site.py
+
+  telegram:
+    needs: publish
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: scheduled-telegram-articles
+      cancel-in-progress: false
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Send due posts after Pages verification
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          RELEASE_APPROVED: "yes"
+        run: python3 .github/publish-telegram.py

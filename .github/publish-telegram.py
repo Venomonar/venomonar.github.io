@@ -161,7 +161,7 @@ def main():
 
     failures = []
     for article, at in slots:
-        if event in {"schedule", "workflow_dispatch"} and article in due:
+        if article in due and (event in {"schedule", "workflow_dispatch"} or os.getenv("RELEASE_APPROVED") == "yes"):
             try:
                 publish(channel, queue["branch"], article, *prepare(article))
             except RuntimeError as error:

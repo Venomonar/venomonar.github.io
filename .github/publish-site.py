@@ -90,7 +90,7 @@ def main():
 
     event = os.environ["GITHUB_EVENT_NAME"]
     branch = queue["branch"]
-    if event == "push":
+    if event == "push" and os.getenv("RELEASE_APPROVED") != "yes":
         for slug in activate(queued, branch):
             print(f"Validated queued site files: {slug}")
         return
