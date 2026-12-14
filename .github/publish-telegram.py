@@ -45,8 +45,8 @@ def telegram(method, fields, cover=None):
             result = json.load(error)
         except (OSError, ValueError):
             raise RuntimeError(f"Telegram {method} returned unreadable HTTP {error.code}.") from None
-    except (OSError, URLError, ValueError):
-        raise RuntimeError(f"No usable response from Telegram {method}.") from None
+    except (OSError, URLError, ValueError) as error:
+        raise RuntimeError(f"No usable response from Telegram {method} ({type(error).__name__}).") from None
     if result.get("ok") is False and 400 <= result.get("error_code", 0) < 500:
         raise TelegramRejected(f"Telegram rejected {method} (HTTP {result['error_code']}).")
     if result.get("ok") is not True or "result" not in result:
@@ -101,6 +101,7 @@ def publish(channel, branch, article, caption, cover):
     slug = article["slug"]
     path = f"repos/{os.environ['GITHUB_REPOSITORY']}/contents/.github/telegram-publications/{slug}.json"
     previous = state_api("GET", f"{path}?ref={quote(branch, safe='')}")
+    retry_sha = article.get("verified_missing_claim")
     if previous:
         state = json.loads(base64.b64decode(previous["content"]))
         if state.get("url") and state.get("snapshot") == article["snapshot"]:
@@ -108,13 +109,16 @@ def publish(channel, branch, article, caption, cover):
                 raise RuntimeError(f"Published post needs a format check: {state['url']}")
             print(f"Already published {slug}: {state['url']}")
             return
-        raise RuntimeError(f"A previous send for {slug} has no confirmed result. Check the channel before retrying.")
+        if state.get("url") or previous["sha"] != retry_sha or state.get("snapshot") != article["snapshot"]:
+            raise RuntimeError(f"A previous send for {slug} has no confirmed result. Check the channel before retrying.")
 
     with urlopen(f"https://venomonar.github.io/assets/{slug}.jpg", timeout=15) as photo:
         if photo.read() != cover:
             raise RuntimeError(f"Cover is not ready on Pages: {slug}")
     state = {"scheduled_for": article["at"], "snapshot": article["snapshot"]}
-    claim_sha = save_state(path, branch, slug, state)
+    if previous:
+        state["retry_of"] = retry_sha
+    claim_sha = save_state(path, branch, slug, state, previous["sha"] if previous else None)
     try:
         message = telegram("sendPhoto", {
             "chat_id": str(channel["id"]),
@@ -161,7 +165,7 @@ def main():
 
     failures = []
     for article, at in slots:
-        if article in due and (event in {"schedule", "workflow_dispatch"} or os.getenv("RELEASE_APPROVED") == "yes"):
+        if article in due and (event in {"schedule", "workflow_dispatch"} or os.getenv("RELEASE_APPROVED") == "yes" or (event == "push" and article.get("verified_missing_claim"))):
             try:
                 publish(channel, queue["branch"], article, *prepare(article))
             except RuntimeError as error:
