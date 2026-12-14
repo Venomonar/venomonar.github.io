@@ -1,35 +1,22 @@
 {
-  "branch": "site-queue/2026-11-27",
+  "branch": "telegram-queue/2026-12-14",
+  "publish_due_on_push": true,
   "articles": [
     {
-      "slug": "fuel-nozzle",
-      "at": "2026-11-27T06:00:00+03:00",
-      "snapshot": "87f176a7c30b6839c8b02bcb8e9e35560e8a05ed",
+      "slug": "mayonnaise-provencal",
+      "at": "2026-12-14T07:01:37+03:00",
+      "snapshot": "a68e81b74b54e6de87a9378dc305b5824cfcf7be",
       "prior": {
-        "index.html": "6628bd9b51d04dcf1adbb68504d52bd93452aa77",
-        "rss.xml": "f03339914b820789c2021bd28caf227900f46dbb"
+        "index.html": "d8f2abe7bfc8c6d89015774778860a4f3e385a35",
+        "rss.xml": "be1878dce7ec8e1809e84fa355268cc86a1831fb"
       },
       "files": {
-        "index.html": "108954bfb7968e25bb13e7f92800620548bf6538",
-        "rss.xml": "ecdaa62e96bdab65528cc0e8b2d30385a3a15b45",
-        "articles/fuel-nozzle/index.html": "7442c1597f6cad98ad9d2de4021447ffb2f9b6a0",
-        "assets/fuel-nozzle.jpg": "d7b0fb80fa2631d9e177678948b9d6177b17679a"
-      }
-    },
-    {
-      "slug": "taxi-price",
-      "at": "2026-11-27T09:00:00+03:00",
-      "snapshot": "a75cbdb62761788711032c98fd4b6b82f76f6589",
-      "prior": {
-        "index.html": "108954bfb7968e25bb13e7f92800620548bf6538",
-        "rss.xml": "ecdaa62e96bdab65528cc0e8b2d30385a3a15b45"
+        "index.html": "019b48e4881cb98d3de50aac2fa26da42d859d2c",
+        "rss.xml": "92d4cdb165221cee32428ac7e95dbf8615119286",
+        "articles/mayonnaise-provencal/index.html": "7c5e33126513ed68453adbc4a65a683b7ef9f4a3",
+        "assets/mayonnaise-provencal.jpg": "d8c9476ac7912f54ee9e73e8f0c7ea0f35a137e8"
       },
-      "files": {
-        "index.html": "3ebeca57b6540e82a32f02041dfc9822ea74fc2a",
-        "rss.xml": "056923a35cf74aa0e7fefe0e0116daf978c3ac65",
-        "articles/taxi-price/index.html": "f13402353fae2a277e6f353066092718b2eed353",
-        "assets/taxi-price.jpg": "3b3a4d93477c1ef62ce84b31eb22ec6609d89ede"
-      }
+      "caption": "Почему майонез называется «Провансаль»?\n\nЕсли в старом рецепте салата встретится ложка прованского масла, майонез можно оставить в холодильнике. Понадобится бутылка оливкового. Прованским в России называли его высший сорт.\n\nПо-французски «по-провансальски» будет à la provençale. В русском языке последнее слово стало названием соуса из желтков, растительного масла и пряностей. В словаре Ожегова и Шведовой даже уточняется, какое масло брали первоначально. Как раз прованское.\n\nУ Куприна к уткам предлагают салат «с трюфелями, провансалем и свежим огурчиком». Догадались, чем заправили салат?\n\nА если в старой кулинарной книге попадётся «капуста провансаль», за майонезом опять можно не ходить. Так называли квашеную капусту с маслом и приправами.\n\nhttps://t.me/shelknulo27"
     }
   ]
 }

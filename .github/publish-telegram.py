@@ -1,5 +1,4 @@
 import base64
-import html
 import json
 import os
 import re
@@ -10,15 +9,9 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 from uuid import uuid4
-from xml.etree import ElementTree
 
 
 CHANNEL = "shelknulo27"
-SITE = "https://venomonar.github.io"
-ENCODED = "{http://purl.org/rss/1.0/modules/content/}encoded"
-COVER_TAG = '<img src="tg://photo?id=cover"/>'
-
-
 class TelegramRejected(RuntimeError):
     pass
 
@@ -39,7 +32,7 @@ def telegram(method, fields, cover=None):
                 .encode("ascii") + value.encode("utf-8") + b"\r\n"
             )
         parts.append(
-            f'--{boundary}\r\nContent-Disposition: form-data; name="cover"; filename="cover.jpg"'
+            f'--{boundary}\r\nContent-Disposition: form-data; name="photo"; filename="cover.jpg"'
             '\r\nContent-Type: image/jpeg\r\n\r\n'.encode("ascii") + cover + b"\r\n"
         )
         data = b"".join(parts) + f"--{boundary}--\r\n".encode("ascii")
@@ -74,19 +67,13 @@ def prepare(article):
     slug = article["slug"]
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
         raise RuntimeError("Invalid queued article slug.")
-    rss = ElementTree.fromstring(queued_file(article, "rss.xml"))
-    link = f"{SITE}/articles/{slug}/"
-    item = next(item for item in rss.findall("./channel/item") if item.findtext("link") == link)
-    title = item.findtext("title", "")
-    content = item.findtext(ENCODED, "")
-    image_pattern = rf'<figure><img src="{re.escape(SITE)}/assets/{slug}\.jpg"[^>]*></figure>'
-    content, image_count = re.subn(image_pattern, COVER_TAG, content)
-    if not title or image_count != 1 or f"https://t.me/{CHANNEL}" not in content:
-        raise RuntimeError(f"Invalid scheduled content for {slug}.")
+    caption = article["caption"].strip()
+    if not caption.endswith(f"https://t.me/{CHANNEL}") or not 1 <= len(caption) <= 1024:
+        raise RuntimeError(f"Invalid Telegram caption: {slug}")
     cover = queued_file(article, f"assets/{slug}.jpg")
     if not cover.startswith(b"\xff\xd8") or len(cover) > 10 * 1024 * 1024:
         raise RuntimeError(f"Invalid cover for {slug}.")
-    return title, content, cover
+    return caption, cover
 
 
 def state_api(method, path, fields=None):
@@ -110,7 +97,7 @@ def save_state(path, branch, slug, state, previous_sha=None):
     return state_api("PUT", path, fields)["content"]["sha"]
 
 
-def publish(channel, branch, article, title, content, cover):
+def publish(channel, branch, article, caption, cover):
     slug = article["slug"]
     path = f"repos/{os.environ['GITHUB_REPOSITORY']}/contents/.github/telegram-publications/{slug}.json"
     previous = state_api("GET", f"{path}?ref={quote(branch, safe='')}")
@@ -126,13 +113,10 @@ def publish(channel, branch, article, title, content, cover):
     state = {"scheduled_for": article["at"], "snapshot": article["snapshot"]}
     claim_sha = save_state(path, branch, slug, state)
     try:
-        message = telegram("sendRichMessage", {
+        message = telegram("sendPhoto", {
             "chat_id": str(channel["id"]),
-            "rich_message": {
-                "html": f"<h1>{html.escape(title)}</h1>\n{content}",
-                "skip_entity_detection": True,
-                "media": [{"id": "cover", "media": {"type": "photo", "media": "attach://cover"}}],
-            },
+            "photo": "attach://photo",
+            "caption": caption,
         }, cover)
     except TelegramRejected:
         state_api("DELETE", path, {
@@ -144,23 +128,11 @@ def publish(channel, branch, article, title, content, cover):
         raise RuntimeError("Telegram did not return a post in the approved channel.")
     state["url"] = f"https://t.me/{CHANNEL}/{message['message_id']}"
     state["published_at"] = datetime.fromtimestamp(message["date"], timezone.utc).isoformat()
-    blocks = message.get("rich_message", {}).get("blocks", [])
-    returned_content = json.dumps(blocks, ensure_ascii=False)
-    photo_positions = [index for index, block in enumerate(blocks) if block.get("type") == "photo"]
-    state["format_verified"] = (
-        title in returned_content and f"https://t.me/{CHANNEL}" in returned_content
-        and photo_positions == [cover_block_index(content)]
-    )
+    state["format_verified"] = bool(message.get("photo")) and message.get("caption") == caption
     save_state(path, branch, slug, state, claim_sha)
     if not state["format_verified"]:
         raise RuntimeError(f"Published post needs a format check: {state['url']}")
     print(f"Published {slug}: {state['url']}")
-
-
-def cover_block_index(content):
-    before_cover, _, _ = content.partition(COVER_TAG)
-    # Telegram's title is a separate first block.
-    return 1 + len(re.findall(r"<(?:p|h[1-6]|ul|ol|blockquote)\b", before_cover))
 
 
 def due_articles(articles, now):
@@ -186,14 +158,14 @@ def main():
 
     failures = []
     for article, at in slots:
-        if event in {"schedule", "workflow_dispatch"} and article in due:
+        if article in due and (event in {"schedule", "workflow_dispatch"} or (event == "push" and queue.get("publish_due_on_push") is True)):
             try:
                 publish(channel, queue["branch"], article, *prepare(article))
             except RuntimeError as error:
                 failures.append(f"{article['slug']}: {error}")
         elif event != "schedule":
-            title, content, _ = prepare(article)
-            print(f"Validated {at.isoformat()} {title}; cover block {cover_block_index(content)}")
+            prepare(article)
+            print(f"Validated {at.isoformat()} {article['slug']}")
 
     if failures:
         raise RuntimeError("\n".join(failures))
