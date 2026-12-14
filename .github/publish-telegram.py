@@ -101,12 +101,6 @@ def publish(channel, branch, article, caption, cover):
     slug = article["slug"]
     path = f"repos/{os.environ['GITHUB_REPOSITORY']}/contents/.github/telegram-publications/{slug}.json"
     previous = state_api("GET", f"{path}?ref={quote(branch, safe='')}")
-    # Retry only the timed-out request checked against the public channel.
-    if previous and previous["sha"] == "8f32ed0ac5166c6660b03505a95bc023deaab554" and slug == "mayonnaise-provencal":
-        previous_claim = previous["sha"]
-        previous = None
-    else:
-        previous_claim = None
     if previous:
         state = json.loads(base64.b64decode(previous["content"]))
         if state.get("url") and state.get("snapshot") == article["snapshot"]:
@@ -116,8 +110,11 @@ def publish(channel, branch, article, caption, cover):
             return
         raise RuntimeError(f"A previous send for {slug} has no confirmed result. Check the channel before retrying.")
 
+    with urlopen(f"https://venomonar.github.io/assets/{slug}.jpg", timeout=15) as photo:
+        if photo.read() != cover:
+            raise RuntimeError(f"Cover is not ready on Pages: {slug}")
     state = {"scheduled_for": article["at"], "snapshot": article["snapshot"]}
-    claim_sha = save_state(path, branch, slug, state, previous_claim)
+    claim_sha = save_state(path, branch, slug, state)
     try:
         message = telegram("sendPhoto", {
             "chat_id": str(channel["id"]),
@@ -164,7 +161,7 @@ def main():
 
     failures = []
     for article, at in slots:
-        if article in due and (event in {"schedule", "workflow_dispatch"} or (event == "push" and queue.get("publish_due_on_push") is True)):
+        if event in {"schedule", "workflow_dispatch"} and article in due:
             try:
                 publish(channel, queue["branch"], article, *prepare(article))
             except RuntimeError as error:

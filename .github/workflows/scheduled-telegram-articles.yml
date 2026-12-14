@@ -9,10 +9,8 @@ on:
       - '.github/site-publications.json'
   workflow_dispatch:
   schedule:
-    - cron: '0 3,6 27 11 *'
-    - cron: '7,17,32,47 3,6 27 11 *'
-    - cron: '17 4-5,7-23 27 11 *'
-    - cron: '17 1,4,7 28 11 *'
+    - cron: '2,12,25,55 9,15,21 14 12 *'
+    - cron: '12 10,16,22 14 12 *'
 
 permissions:
   contents: write
