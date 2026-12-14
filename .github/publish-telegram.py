@@ -38,7 +38,7 @@ def telegram(method, fields, cover=None):
         data = b"".join(parts) + f"--{boundary}--\r\n".encode("ascii")
     request = Request(f"https://api.telegram.org/bot{token}/{method}", data, headers)
     try:
-        with urlopen(request, timeout=30) as response:
+        with urlopen(request, timeout=75) as response:
             result = json.load(response)
     except HTTPError as error:
         try:
@@ -101,6 +101,12 @@ def publish(channel, branch, article, caption, cover):
     slug = article["slug"]
     path = f"repos/{os.environ['GITHUB_REPOSITORY']}/contents/.github/telegram-publications/{slug}.json"
     previous = state_api("GET", f"{path}?ref={quote(branch, safe='')}")
+    # Retry only the timed-out request checked against the public channel.
+    if previous and previous["sha"] == "8f32ed0ac5166c6660b03505a95bc023deaab554" and slug == "mayonnaise-provencal":
+        previous_claim = previous["sha"]
+        previous = None
+    else:
+        previous_claim = None
     if previous:
         state = json.loads(base64.b64decode(previous["content"]))
         if state.get("url") and state.get("snapshot") == article["snapshot"]:
@@ -111,13 +117,13 @@ def publish(channel, branch, article, caption, cover):
         raise RuntimeError(f"A previous send for {slug} has no confirmed result. Check the channel before retrying.")
 
     state = {"scheduled_for": article["at"], "snapshot": article["snapshot"]}
-    claim_sha = save_state(path, branch, slug, state)
+    claim_sha = save_state(path, branch, slug, state, previous_claim)
     try:
         message = telegram("sendPhoto", {
             "chat_id": str(channel["id"]),
-            "photo": "attach://photo",
+            "photo": f"https://venomonar.github.io/assets/{slug}.jpg",
             "caption": caption,
-        }, cover)
+        })
     except TelegramRejected:
         state_api("DELETE", path, {
             "message": f"Clear rejected Telegram publication for {slug}", "sha": claim_sha, "branch": branch,
