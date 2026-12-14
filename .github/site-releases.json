@@ -45,6 +45,238 @@
         "index.html": "4b5e34ba7dbb514e387f179b569ec581ff10ecfb",
         "rss.xml": "be8f0bb43f2fc57edc8e67054f7e6887dd36fc3e"
       }
+    },
+    {
+      "slug": "alenka-portrait",
+      "at": "2026-12-15T06:00:00+03:00",
+      "prior": {
+        "index.html": "fad8d374838fb37036721693315988e49047fb69",
+        "rss.xml": "c0cd733c1c4c694862b1aecf5abe8ed08d2d77ac"
+      },
+      "files": {
+        "index.html": "2c158c0a6df50561e20ae546185238cbe2c66ee9",
+        "rss.xml": "cf64f07dcefedd85e80902fad06a549c1310574c",
+        "articles/alenka-portrait/index.html": "73258e0ecc0f95d7a4077dc454e3244607701829",
+        "assets/alenka-portrait.jpg": "04d05f3c519fdd1aa06663eeb038a5b1228230db",
+        "assets/alenka-portrait-25a.jpg": "67cc9f87d5ea646e7e5ad6ac4fa4470ee1467a18",
+        "assets/alenka-portrait-pram.jpg": "95c6403b3f85733698703eca75f16d642e0e85d9"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
+    },
+    {
+      "slug": "doshirak-tray",
+      "at": "2026-12-15T12:00:00+03:00",
+      "prior": {
+        "index.html": "2c158c0a6df50561e20ae546185238cbe2c66ee9",
+        "rss.xml": "cf64f07dcefedd85e80902fad06a549c1310574c"
+      },
+      "files": {
+        "index.html": "ea7ac020a7b11f44503889cfac5894e3b155c096",
+        "rss.xml": "d55ceb668e634d6f55a87a944ba32eaa4c082d1f",
+        "articles/doshirak-tray/index.html": "c4a95e66a84463989b5dfcd5e5966581639a25ca",
+        "assets/doshirak-tray.jpg": "257d3cdd51d2c5c2150ecbbeb17e398c66369a4b"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
+    },
+    {
+      "slug": "home-alone-count",
+      "at": "2026-12-15T18:00:00+03:00",
+      "prior": {
+        "index.html": "ea7ac020a7b11f44503889cfac5894e3b155c096",
+        "rss.xml": "d55ceb668e634d6f55a87a944ba32eaa4c082d1f"
+      },
+      "files": {
+        "index.html": "95fc0b074d668541deb4fc77ca88e48c9235d158",
+        "rss.xml": "661da71b17a618a1531a76638cd15ca3151c1da6",
+        "articles/home-alone-count/index.html": "16f76e91e956198ac8780978ac5f254f5bc5b4e1",
+        "assets/home-alone-count.jpg": "c54979f520236b63e96315a16f5531870b33a161"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
+    },
+    {
+      "slug": "dust-closed-windows",
+      "at": "2026-12-16T00:00:00+03:00",
+      "prior": {
+        "index.html": "95fc0b074d668541deb4fc77ca88e48c9235d158",
+        "rss.xml": "661da71b17a618a1531a76638cd15ca3151c1da6"
+      },
+      "files": {
+        "index.html": "1df95c19fc961c40208ac5dadf1597e3e3568e13",
+        "rss.xml": "6bdd6fcd733c7b2394ddbff6a1a92eac19fee67f",
+        "articles/dust-closed-windows/index.html": "f169294506d5c6594c983d5b46ebb89148663c0d",
+        "assets/dust-closed-windows.jpg": "0539ff9ff0c5a27f042564207ffe2a8e2141ab9c",
+        "assets/dust-closed-windows-lint.jpg": "1e568a0b9720e490cffab5c5b31baf1788c158ab"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
+    },
+    {
+      "slug": "baltic-sprats",
+      "at": "2026-12-16T06:00:00+03:00",
+      "prior": {
+        "index.html": "1df95c19fc961c40208ac5dadf1597e3e3568e13",
+        "rss.xml": "6bdd6fcd733c7b2394ddbff6a1a92eac19fee67f"
+      },
+      "files": {
+        "index.html": "a441a9339bdaa6b33d1bbfe66725bef51f792146",
+        "rss.xml": "ad9fe80a57af0ac8bbe85cd5884a5de1eea75ff6",
+        "articles/baltic-sprats/index.html": "849404527319a9e2616a3df49b4d7d1d055c6913",
+        "assets/baltic-sprats.jpg": "9a44286de0a0156033b072f3f958ad4227cfb673",
+        "assets/baltic-sprats-29a.jpg": "4846dfb4b405a239a573e8b3823dc7e245253a67"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
+    },
+    {
+      "slug": "curd-bar-price",
+      "at": "2026-12-16T12:00:00+03:00",
+      "prior": {
+        "index.html": "a441a9339bdaa6b33d1bbfe66725bef51f792146",
+        "rss.xml": "ad9fe80a57af0ac8bbe85cd5884a5de1eea75ff6"
+      },
+      "files": {
+        "index.html": "8b16a52929544fadfdc4be4a03ebfd9e72d08e71",
+        "rss.xml": "e78aecb42f7e7a0ba851e34f70ab810294b90492",
+        "articles/curd-bar-price/index.html": "1e6beb7cb744c62e9a6476dd3b1e2eab3ac4ae54",
+        "assets/curd-bar-price.jpg": "671f84eef2a1b0fd506a950ced911b1221bdd64c"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
+    },
+    {
+      "slug": "ded-moroz-colors",
+      "at": "2026-12-16T18:00:00+03:00",
+      "prior": {
+        "index.html": "8b16a52929544fadfdc4be4a03ebfd9e72d08e71",
+        "rss.xml": "e78aecb42f7e7a0ba851e34f70ab810294b90492"
+      },
+      "files": {
+        "index.html": "6440219c7da9f0448ac28880bbdb89bd97e5d47c",
+        "rss.xml": "ba06c91984b6678a11af614bec0eae713bf43b54",
+        "articles/ded-moroz-colors/index.html": "b811654ec8e38b31b12d813b8539504b1f6c0009",
+        "assets/ded-moroz-colors.jpg": "e44c419ab9a6bcba52db79f3b17fd95247e7d18a",
+        "assets/ded-moroz-colors-pair.jpg": "5300c40e379fe3e06c2e696bec6795e755874952"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
+    },
+    {
+      "slug": "baikal-clear-ice",
+      "at": "2026-12-17T00:00:00+03:00",
+      "prior": {
+        "index.html": "6440219c7da9f0448ac28880bbdb89bd97e5d47c",
+        "rss.xml": "ba06c91984b6678a11af614bec0eae713bf43b54"
+      },
+      "files": {
+        "index.html": "530273d88e33be39888d88479faf9edc62d71298",
+        "rss.xml": "45940339c5dc5ad92c1d90b03d34594621b6beda",
+        "articles/baikal-clear-ice/index.html": "80a44d84f2aa2de23b349f99e58821b16df98c44",
+        "assets/baikal-clear-ice.jpg": "f1a6cc2677e5938ddf563ee9571a823ee7d6c38b",
+        "assets/baikal-clear-ice-ice.jpg": "10d70371689ada1568e776ac2d05b31aff3396cb"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
+    },
+    {
+      "slug": "toblerone-bear",
+      "at": "2026-12-17T06:00:00+03:00",
+      "prior": {
+        "index.html": "530273d88e33be39888d88479faf9edc62d71298",
+        "rss.xml": "45940339c5dc5ad92c1d90b03d34594621b6beda"
+      },
+      "files": {
+        "index.html": "d4fb488fa740f494257be8d7f11850bac921edf6",
+        "rss.xml": "a3b5e71050737ea56da2a8827ad64b404f1a21f1",
+        "articles/toblerone-bear/index.html": "5991c84585a870eea1dd438b886b8a362de9379c",
+        "assets/toblerone-bear.jpg": "e3b3ab9a7af9bd4d516e17f8d2db53544297dc0f",
+        "assets/toblerone-bear-t1.jpg": "f7e02ba02248508e79386a2bb43abc3b0ef28a3f",
+        "assets/toblerone-bear-t3.jpg": "ee89b31a485d4a4fd427138d9332d8adc27bce40"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
+    },
+    {
+      "slug": "tree-power",
+      "at": "2026-12-17T12:00:00+03:00",
+      "prior": {
+        "index.html": "d4fb488fa740f494257be8d7f11850bac921edf6",
+        "rss.xml": "a3b5e71050737ea56da2a8827ad64b404f1a21f1"
+      },
+      "files": {
+        "index.html": "f67bcee4cdf55b149d3eae015251f95ba9c10830",
+        "rss.xml": "ae02c6c8b94ad5957210e2dfd213e891a185fb69",
+        "articles/tree-power/index.html": "a04bc76cb6efc5d368919df164399a7b58884d0e",
+        "assets/tree-power.jpg": "f6121351484da52b92d124c7b81df44c4709d2d9"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
+    },
+    {
+      "slug": "snow-maiden-family",
+      "at": "2026-12-17T18:00:00+03:00",
+      "prior": {
+        "index.html": "f67bcee4cdf55b149d3eae015251f95ba9c10830",
+        "rss.xml": "ae02c6c8b94ad5957210e2dfd213e891a185fb69"
+      },
+      "files": {
+        "index.html": "520c77cf08b605e97343d00f69cf66da29b0ddfa",
+        "rss.xml": "d4301bc345b79bf23e8fb37c70b078b9cd09e8f1",
+        "articles/snow-maiden-family/index.html": "eb38197b8d09a5f78904aa3dd558b6a21d464213",
+        "assets/snow-maiden-family.jpg": "22a9e9dee17b09c48c6db35c8975a2ca9dcf872d"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
+    },
+    {
+      "slug": "bathroom-window",
+      "at": "2026-12-18T00:00:00+03:00",
+      "prior": {
+        "index.html": "520c77cf08b605e97343d00f69cf66da29b0ddfa",
+        "rss.xml": "d4301bc345b79bf23e8fb37c70b078b9cd09e8f1"
+      },
+      "files": {
+        "index.html": "28df0c3c0bdafc28075f678f8da1815beaaa95de",
+        "rss.xml": "eaf58c6a2642a8e35996242a196415d475766de1",
+        "articles/bathroom-window/index.html": "f7a539a2d7dfa4fea9698b202e33917bfd0a13c0",
+        "assets/bathroom-window.jpg": "239d1ef4b6e0802453119adc63c2a9d8da224744"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
+    },
+    {
+      "slug": "crab-chips",
+      "at": "2026-12-18T06:00:00+03:00",
+      "prior": {
+        "index.html": "28df0c3c0bdafc28075f678f8da1815beaaa95de",
+        "rss.xml": "eaf58c6a2642a8e35996242a196415d475766de1"
+      },
+      "files": {
+        "index.html": "9387fb1a9b7ce04f2972e131cf606f818e0bb94b",
+        "rss.xml": "04faba6bf78c449c8c5d6f58b5b3c98e64d93d74",
+        "articles/crab-chips/index.html": "0e3344a8986a970bc175a1ccf5111987b5587104",
+        "assets/crab-chips.jpg": "6fc7619771395a2aa160ba03b83e71a1da320621"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
+    },
+    {
+      "slug": "old-new-year",
+      "at": "2026-12-18T12:00:00+03:00",
+      "prior": {
+        "index.html": "9387fb1a9b7ce04f2972e131cf606f818e0bb94b",
+        "rss.xml": "04faba6bf78c449c8c5d6f58b5b3c98e64d93d74"
+      },
+      "files": {
+        "index.html": "bbaa2fd902ec9c48b6dc07774c030a4c61cc3e8b",
+        "rss.xml": "bf59d9eeac43f401b2b18667136f8c68eb950fb1",
+        "articles/old-new-year/index.html": "8478b58017210b2a7960c37a61897ddc47e1769b",
+        "assets/old-new-year.jpg": "d636386e04523b3fe1b489be3c2ddc582f6c1fb7"
+      },
+      "bundle": ".github/editions-2026-12.xz",
+      "snapshot": "064309abb366a7ea8327454e1d7039d072344be4"
     }
   ]
 }
