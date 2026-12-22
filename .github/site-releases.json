@@ -294,6 +294,73 @@
       },
       "bundle": ".github/editions-extra-173.xz",
       "snapshot": "e373232f89dbf44649a2e5e14a87cedf3bcfea49"
+    },
+    {
+      "slug": "pepsi-submarines",
+      "at": "2026-12-22T00:00:00+03:00",
+      "prior": {
+        "index.html": "4214fcc82c36ca14ed36aa15a033e14013754bf1",
+        "rss.xml": "136a5e6b7ec6fb61edccb99e9a90841d1484ff15"
+      },
+      "files": {
+        "index.html": "30d15e4194283cff0891271ca459610326321804",
+        "rss.xml": "9f99ece76a0b2e14e32c536ef1fc8d3dcbd92183",
+        "articles/pepsi-submarines/index.html": "36dd793f25fc8904fab40c0c833faef7f7e29d97",
+        "assets/pepsi-submarines.jpg": "f0af382ed3f07bf7e015070d71f3f31401c71ba8"
+      },
+      "bundle": ".github/editions-2026-12-22.xz",
+      "snapshot": "e0f9e56a217eb65dab9be8253d76d684b516859c"
+    },
+    {
+      "slug": "olivier-history",
+      "at": "2026-12-22T06:00:00+03:00",
+      "prior": {
+        "index.html": "30d15e4194283cff0891271ca459610326321804",
+        "rss.xml": "9f99ece76a0b2e14e32c536ef1fc8d3dcbd92183"
+      },
+      "files": {
+        "index.html": "67c45b6d02bc3bf126a2c89649d10e3f1b7d047e",
+        "rss.xml": "1e9c664e113893b6683f78e4d9e12092e4513fc9",
+        "articles/olivier-history/index.html": "db886ab32b1cbded48058df0baa23f16c2283e75",
+        "assets/olivier-history.jpg": "e0856a580466dd9b3fd1329661c5bea748abd2cd",
+        "assets/olivier-history-recipe.jpg": "c8f2a686ab6fcbdd5a855cb620cd924c90c1b21c"
+      },
+      "bundle": ".github/editions-2026-12-22.xz",
+      "snapshot": "e0f9e56a217eb65dab9be8253d76d684b516859c"
+    },
+    {
+      "slug": "wildberries-pickup-pay",
+      "at": "2026-12-22T12:00:00+03:00",
+      "prior": {
+        "index.html": "67c45b6d02bc3bf126a2c89649d10e3f1b7d047e",
+        "rss.xml": "1e9c664e113893b6683f78e4d9e12092e4513fc9"
+      },
+      "files": {
+        "index.html": "38f2fc0083189787c55c617f913eac34e5e3fa3e",
+        "rss.xml": "155527326f09fc4c232bb686405f93a316e420f1",
+        "articles/wildberries-pickup-pay/index.html": "27a46ba90eea2b6d7428a30532cffb66d75a56a8",
+        "assets/wildberries-pickup-pay.jpg": "ebf9e69db7af11f9fb4a6be8c6b2d4379d1caa33"
+      },
+      "bundle": ".github/editions-2026-12-22.xz",
+      "snapshot": "e0f9e56a217eb65dab9be8253d76d684b516859c"
+    },
+    {
+      "slug": "soviet-new-year-tree",
+      "at": "2026-12-22T18:00:00+03:00",
+      "prior": {
+        "index.html": "38f2fc0083189787c55c617f913eac34e5e3fa3e",
+        "rss.xml": "155527326f09fc4c232bb686405f93a316e420f1"
+      },
+      "files": {
+        "index.html": "1b46115a1876f6eeaccf9c3cec76848103969c2c",
+        "rss.xml": "a38a00d5d82253256ce425f6e5d659e635def496",
+        "articles/soviet-new-year-tree/index.html": "3d1254ab1e6cb29efd6bff71d7d15a313a78fe5b",
+        "assets/soviet-new-year-tree.jpg": "059b7dbffb4adb8c222330df3ec4dd4ff024db40",
+        "assets/soviet-new-year-tree-1935.jpg": "bc37b824c5d71a1ba19cd10757b3e2b67097f003",
+        "assets/soviet-new-year-tree-1952.jpg": "c0187a19901dfd01b83dcf6266c1820acda6daab"
+      },
+      "bundle": ".github/editions-2026-12-22.xz",
+      "snapshot": "e0f9e56a217eb65dab9be8253d76d684b516859c"
     }
   ]
 }
