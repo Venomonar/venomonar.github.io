@@ -361,6 +361,22 @@
       },
       "bundle": ".github/editions-2026-12-22.xz",
       "snapshot": "e0f9e56a217eb65dab9be8253d76d684b516859c"
+    },
+    {
+      "slug": "herring-shuba",
+      "at": "2026-12-23T09:47:32+03:00",
+      "prior": {
+        "index.html": "1b46115a1876f6eeaccf9c3cec76848103969c2c",
+        "rss.xml": "a38a00d5d82253256ce425f6e5d659e635def496"
+      },
+      "files": {
+        "index.html": "9d486b4f8658d422839b135b833854e3403c658d",
+        "rss.xml": "ddc15a1293089f4f2b1554ec1c89ebeb2b66aca9",
+        "articles/herring-shuba/index.html": "c25ca6e6b487bdc10e671e40a92fa899b48bf4b3",
+        "assets/herring-shuba.jpg": "56d536c01d1afac0f26be0539df90cda75e31663"
+      },
+      "bundle": ".github/editions-series-195.xz",
+      "snapshot": "5e1608b9f0734535b0d2b87190256d7347fe1a51"
     }
   ]
 }
