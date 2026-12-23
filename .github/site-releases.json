@@ -377,6 +377,56 @@
       },
       "bundle": ".github/editions-series-195.xz",
       "snapshot": "5e1608b9f0734535b0d2b87190256d7347fe1a51"
+    },
+    {
+      "slug": "kinder-usa",
+      "at": "2026-12-23T12:00:00+03:00",
+      "prior": {
+        "index.html": "9d486b4f8658d422839b135b833854e3403c658d",
+        "rss.xml": "ddc15a1293089f4f2b1554ec1c89ebeb2b66aca9"
+      },
+      "files": {
+        "index.html": "ecf8c2e629645bc0fd917ebc274d5415ecdfe0b8",
+        "rss.xml": "8779fbd7a510dc73a6608c3af4c29f306a371c50",
+        "articles/kinder-usa/index.html": "a47c97fb6306e12542b4b42a6287a7e2b6e08590",
+        "assets/kinder-usa.jpg": "11f3b03861e3dbdfc49fc7346845f1bb5dbe3499",
+        "assets/kinder-usa-joy.jpg": "7686ba3fe444130b90208291d879e7cda8217dfe"
+      },
+      "bundle": ".github/editions-series-150-189-187.xz",
+      "snapshot": "ac71945d930e2a2e0e4eeab888b5f12622d0ec90"
+    },
+    {
+      "slug": "apple-logo-bite",
+      "at": "2026-12-23T18:00:00+03:00",
+      "prior": {
+        "index.html": "ecf8c2e629645bc0fd917ebc274d5415ecdfe0b8",
+        "rss.xml": "8779fbd7a510dc73a6608c3af4c29f306a371c50"
+      },
+      "files": {
+        "index.html": "cd4a185f20f915776b921a0b8ce232c9ca8d40a9",
+        "rss.xml": "0fa143b249e2bcf6638981533a2ca7a65937fb4c",
+        "articles/apple-logo-bite/index.html": "cdf85696bd5227941fe9af957723f3490f4945ee",
+        "assets/apple-logo-bite.jpg": "21e0a023240725694f269bd06baa5ec214454afb"
+      },
+      "bundle": ".github/editions-series-150-189-187.xz",
+      "snapshot": "ac71945d930e2a2e0e4eeab888b5f12622d0ec90"
+    },
+    {
+      "slug": "first-website",
+      "at": "2026-12-24T00:00:00+03:00",
+      "prior": {
+        "index.html": "cd4a185f20f915776b921a0b8ce232c9ca8d40a9",
+        "rss.xml": "0fa143b249e2bcf6638981533a2ca7a65937fb4c"
+      },
+      "files": {
+        "index.html": "240fadbbdc7dd0bafe2d8cff48a21213e52a036b",
+        "rss.xml": "4b547c866302a7a4e5460cad11dfd605a38fdf37",
+        "articles/first-website/index.html": "c033d8965f8672b23249797c1382d32d1cceba79",
+        "assets/first-website.jpg": "efae9ed0ce3ef428e05ec6eca227ca3d9d10cfbc",
+        "assets/first-website-archive.jpg": "2169cd3425af8a0ee9138d3e1f81c5c8d619fdab"
+      },
+      "bundle": ".github/editions-series-150-189-187.xz",
+      "snapshot": "ac71945d930e2a2e0e4eeab888b5f12622d0ec90"
     }
   ]
 }
