@@ -427,6 +427,74 @@
       },
       "bundle": ".github/editions-series-150-189-187.xz",
       "snapshot": "ac71945d930e2a2e0e4eeab888b5f12622d0ec90"
+    },
+    {
+      "slug": "doctors-sausage",
+      "at": "2026-12-24T06:00:00+03:00",
+      "prior": {
+        "index.html": "240fadbbdc7dd0bafe2d8cff48a21213e52a036b",
+        "rss.xml": "4b547c866302a7a4e5460cad11dfd605a38fdf37"
+      },
+      "files": {
+        "index.html": "0ae7e8ef9ec97ed1f540f3a945e4f7e7cb188e18",
+        "rss.xml": "8b9bfe8748c2a25dcd14762156de4da62614687e",
+        "articles/doctors-sausage/index.html": "ec00632891f07364de5e19aa8394f4fd81a1b27e",
+        "assets/doctors-sausage.jpg": "4ff9916e16025f2aa73297fb7b257f96313a0466",
+        "assets/doctors-sausage-gost.jpg": "e40556ecf0446da0fe7aaba2e5638611eb69fc8a"
+      },
+      "bundle": ".github/editions-series-141-176-166-188.xz",
+      "snapshot": "3615cfdbb8b56012e73eefa407f0df335f00bd37"
+    },
+    {
+      "slug": "supermarket-expiry",
+      "at": "2026-12-24T12:00:00+03:00",
+      "prior": {
+        "index.html": "0ae7e8ef9ec97ed1f540f3a945e4f7e7cb188e18",
+        "rss.xml": "8b9bfe8748c2a25dcd14762156de4da62614687e"
+      },
+      "files": {
+        "index.html": "f5e032ef46da68d4dc1497b3b2083a3d78c6a6f3",
+        "rss.xml": "add49aac3388972d7b9b2582d245612f5b373f61",
+        "articles/supermarket-expiry/index.html": "c96a24e8d752c91234af5d3a4720e76c19ff6efa",
+        "assets/supermarket-expiry.jpg": "bb7ed9ca8b67119ecb82c2985629e07707db96e6",
+        "assets/supermarket-expiry-bread.jpg": "aef54894f111fd580deed2ef1fd722bca2ea4fb5"
+      },
+      "bundle": ".github/editions-series-141-176-166-188.xz",
+      "snapshot": "3615cfdbb8b56012e73eefa407f0df335f00bd37"
+    },
+    {
+      "slug": "irony-flat",
+      "at": "2026-12-24T18:00:00+03:00",
+      "prior": {
+        "index.html": "f5e032ef46da68d4dc1497b3b2083a3d78c6a6f3",
+        "rss.xml": "add49aac3388972d7b9b2582d245612f5b373f61"
+      },
+      "files": {
+        "index.html": "4f1046ce408d9a327aae4dc2d7dc8e428cac63b4",
+        "rss.xml": "ee7cf77a0efe0e48e8496d883d667bd414847c21",
+        "articles/irony-flat/index.html": "c4f4fde9ae2daf5726929bef11647746c6b82213",
+        "assets/irony-flat.jpg": "062a24c9d322b2da5273deb44f2421cb9f7435ef",
+        "assets/irony-flat-house.jpg": "ac18fe16f34fd4fa363b3c1bb21fc75e264a3469"
+      },
+      "bundle": ".github/editions-series-141-176-166-188.xz",
+      "snapshot": "3615cfdbb8b56012e73eefa407f0df335f00bd37"
+    },
+    {
+      "slug": "icq-goodbye",
+      "at": "2026-12-25T00:00:00+03:00",
+      "prior": {
+        "index.html": "4f1046ce408d9a327aae4dc2d7dc8e428cac63b4",
+        "rss.xml": "ee7cf77a0efe0e48e8496d883d667bd414847c21"
+      },
+      "files": {
+        "index.html": "830f763576f6e9f8c71bb2411002271de62d2b19",
+        "rss.xml": "e2e6b9725d90f73ab66818f5a956414df43cbe59",
+        "articles/icq-goodbye/index.html": "6b7e15dbb423af9ae8f1de22f334b23336400325",
+        "assets/icq-goodbye.jpg": "22d8b9f57974e0c6b77ee5f3dafab72b4a8c84ef",
+        "assets/icq-goodbye-list.jpg": "4b735f6503311d9c30f81ed0f21b8370d4153ffb"
+      },
+      "bundle": ".github/editions-series-141-176-166-188.xz",
+      "snapshot": "3615cfdbb8b56012e73eefa407f0df335f00bd37"
     }
   ]
 }
