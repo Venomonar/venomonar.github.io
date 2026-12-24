@@ -495,6 +495,73 @@
       },
       "bundle": ".github/editions-series-141-176-166-188.xz",
       "snapshot": "3615cfdbb8b56012e73eefa407f0df335f00bd37"
+    },
+    {
+      "slug": "milka-cow",
+      "at": "2026-12-25T06:00:00+03:00",
+      "prior": {
+        "index.html": "830f763576f6e9f8c71bb2411002271de62d2b19",
+        "rss.xml": "e2e6b9725d90f73ab66818f5a956414df43cbe59"
+      },
+      "files": {
+        "index.html": "2fca42fdbb4fab816f2416e5a5a9d989843bd4f6",
+        "rss.xml": "e5335682701e4cebf4f300b6405f030430ddd19a",
+        "articles/milka-cow/index.html": "4b7bd6b12902c44d3980f57436273c6153ab5dff",
+        "assets/milka-cow.jpg": "0d2a2206a8a0e63c9281f89127eeddeda209893f",
+        "assets/milka-cow-paris.jpg": "8065ea1f13eaf3d298b00e8a1b429738464fe051"
+      },
+      "bundle": ".github/editions-series-143-174-163-153.xz",
+      "snapshot": "bb4675caafa7e9c8c49b9c9b8a0a8eb8c5a10d70"
+    },
+    {
+      "slug": "same-factory",
+      "at": "2026-12-25T12:00:00+03:00",
+      "prior": {
+        "index.html": "2fca42fdbb4fab816f2416e5a5a9d989843bd4f6",
+        "rss.xml": "e5335682701e4cebf4f300b6405f030430ddd19a"
+      },
+      "files": {
+        "index.html": "6dbeaea622c9af7cd90092b841a96dc25954b224",
+        "rss.xml": "250dbec4e0324b95606778aa1f04b7abd280d587",
+        "articles/same-factory/index.html": "c7ec3e9b4fb1d889271c5dba8cf3f55b32fa85fc",
+        "assets/same-factory.jpg": "58257e235f15be1d3a5b5b8dd0f74cbe6af47ff7",
+        "assets/same-factory-peugeot.jpg": "9fa940adb8c6e497213de7d41ad76521c16e91b6"
+      },
+      "bundle": ".github/editions-series-143-174-163-153.xz",
+      "snapshot": "bb4675caafa7e9c8c49b9c9b8a0a8eb8c5a10d70"
+    },
+    {
+      "slug": "home-alone-house",
+      "at": "2026-12-25T18:00:00+03:00",
+      "prior": {
+        "index.html": "6dbeaea622c9af7cd90092b841a96dc25954b224",
+        "rss.xml": "250dbec4e0324b95606778aa1f04b7abd280d587"
+      },
+      "files": {
+        "index.html": "11f68b856163515b5caedf767f0a3be23ce06883",
+        "rss.xml": "6df381948bffce6b687ed159d64134e5d9b08a28",
+        "articles/home-alone-house/index.html": "874365eb31b3b862c50b9da693c2b4487ddaa1ce",
+        "assets/home-alone-house.jpg": "7e935623eb5b7f815e9863dfe33fb1c4ed584598"
+      },
+      "bundle": ".github/editions-series-143-174-163-153.xz",
+      "snapshot": "bb4675caafa7e9c8c49b9c9b8a0a8eb8c5a10d70"
+    },
+    {
+      "slug": "soda-machine",
+      "at": "2026-12-26T00:00:00+03:00",
+      "prior": {
+        "index.html": "11f68b856163515b5caedf767f0a3be23ce06883",
+        "rss.xml": "6df381948bffce6b687ed159d64134e5d9b08a28"
+      },
+      "files": {
+        "index.html": "7cd219c258967cd39df73b02d156830ab7634659",
+        "rss.xml": "958a83c4a49862e72b7fc9681da2dbee604a1c03",
+        "articles/soda-machine/index.html": "f7c63534b28796a08683e45bcb2fc669b8e21ca4",
+        "assets/soda-machine.jpg": "c890d6b3112294ddd14bd99686c0d3f4a2f5da5b",
+        "assets/soda-machine-wash.jpg": "77ddf6f392f3697248365dbcc1b202f528d6469e"
+      },
+      "bundle": ".github/editions-series-143-174-163-153.xz",
+      "snapshot": "bb4675caafa7e9c8c49b9c9b8a0a8eb8c5a10d70"
     }
   ]
 }
