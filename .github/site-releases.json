@@ -539,94 +539,94 @@
       },
       "files": {
         "index.html": "11f68b856163515b5caedf767f0a3be23ce06883",
-        "rss.xml": "6df381948bffce6b687ed159d64134e5d9b08a28",
-        "articles/home-alone-house/index.html": "874365eb31b3b862c50b9da693c2b4487ddaa1ce",
+        "rss.xml": "308297a992c23f22affbf80bf3d4dbddd34ae064",
+        "articles/home-alone-house/index.html": "98a1b12a4c410ac83f2c3e3883c1ab988b2da934",
         "assets/home-alone-house.jpg": "7e935623eb5b7f815e9863dfe33fb1c4ed584598"
       },
-      "bundle": ".github/editions-series-143-174-163-153.xz",
-      "snapshot": "bb4675caafa7e9c8c49b9c9b8a0a8eb8c5a10d70"
+      "bundle": ".github/editions-2026-12-25-subscribe.xz",
+      "snapshot": "b09d086920b8b9c7ce2b443d4f1cfb3704579c60"
     },
     {
       "slug": "soda-machine",
       "at": "2026-12-26T00:00:00+03:00",
       "prior": {
         "index.html": "11f68b856163515b5caedf767f0a3be23ce06883",
-        "rss.xml": "6df381948bffce6b687ed159d64134e5d9b08a28"
+        "rss.xml": "308297a992c23f22affbf80bf3d4dbddd34ae064"
       },
       "files": {
         "index.html": "7cd219c258967cd39df73b02d156830ab7634659",
-        "rss.xml": "958a83c4a49862e72b7fc9681da2dbee604a1c03",
-        "articles/soda-machine/index.html": "f7c63534b28796a08683e45bcb2fc669b8e21ca4",
+        "rss.xml": "18c797dafc7407af86b56e97a4cbac3c59e17941",
+        "articles/soda-machine/index.html": "ee6abff9892020a0f5e3248381af8ae8d4a88ec7",
         "assets/soda-machine.jpg": "c890d6b3112294ddd14bd99686c0d3f4a2f5da5b",
         "assets/soda-machine-wash.jpg": "77ddf6f392f3697248365dbcc1b202f528d6469e"
       },
-      "bundle": ".github/editions-series-143-174-163-153.xz",
-      "snapshot": "bb4675caafa7e9c8c49b9c9b8a0a8eb8c5a10d70"
+      "bundle": ".github/editions-2026-12-25-subscribe.xz",
+      "snapshot": "b09d086920b8b9c7ce2b443d4f1cfb3704579c60"
     },
     {
       "slug": "rossiya-chocolate",
       "at": "2026-12-26T06:00:00+03:00",
       "prior": {
         "index.html": "7cd219c258967cd39df73b02d156830ab7634659",
-        "rss.xml": "958a83c4a49862e72b7fc9681da2dbee604a1c03"
+        "rss.xml": "18c797dafc7407af86b56e97a4cbac3c59e17941"
       },
       "files": {
         "index.html": "012ef70c53fba1eba351516dbd5a012fffe25b5b",
-        "rss.xml": "4d4396e1222a3f5126052824d0fece72f88c7262",
-        "articles/rossiya-chocolate/index.html": "bb7233c283d235be9c423187f07df8f7ba306f3b",
+        "rss.xml": "78d7d66f2f7a5698b871b2486c6cb321fbf1f134",
+        "articles/rossiya-chocolate/index.html": "04ed4adedf9fb6fb762713c1f99e25c935e2fbe5",
         "assets/rossiya-chocolate.jpg": "e114818d736519a1a648a3a806ee2da4d694bfcc"
       },
-      "bundle": ".github/editions-series-136-182-165-139.xz",
-      "snapshot": "8b7a41cadb1f2b77cf6810fd16da8cd887ea6ae5"
+      "bundle": ".github/editions-2026-12-25-subscribe.xz",
+      "snapshot": "b09d086920b8b9c7ce2b443d4f1cfb3704579c60"
     },
     {
       "slug": "grocery-cards",
       "at": "2026-12-26T12:00:00+03:00",
       "prior": {
         "index.html": "012ef70c53fba1eba351516dbd5a012fffe25b5b",
-        "rss.xml": "4d4396e1222a3f5126052824d0fece72f88c7262"
+        "rss.xml": "78d7d66f2f7a5698b871b2486c6cb321fbf1f134"
       },
       "files": {
         "index.html": "887849bc1843207f99facbfdd18b1211cb750960",
-        "rss.xml": "bf3f13e24b7d0ae967bb2e9f7a1cef116519d0a8",
-        "articles/grocery-cards/index.html": "effc5b852f11d0d6f0c4a4a9d43d33b161d4de31",
+        "rss.xml": "df90752f4fa60c9be9976cd16bc5bd2b4a704c5b",
+        "articles/grocery-cards/index.html": "0f01f33cbf0bdd25d1f8a033fb87d718a007d8b4",
         "assets/grocery-cards.jpg": "9e556c8e2ee06758fcc941cfb31baf9deb9c6a2c"
       },
-      "bundle": ".github/editions-series-136-182-165-139.xz",
-      "snapshot": "8b7a41cadb1f2b77cf6810fd16da8cd887ea6ae5"
+      "bundle": ".github/editions-2026-12-25-subscribe.xz",
+      "snapshot": "b09d086920b8b9c7ce2b443d4f1cfb3704579c60"
     },
     {
       "slug": "wolf-whistle",
       "at": "2026-12-26T18:00:00+03:00",
       "prior": {
         "index.html": "887849bc1843207f99facbfdd18b1211cb750960",
-        "rss.xml": "bf3f13e24b7d0ae967bb2e9f7a1cef116519d0a8"
+        "rss.xml": "df90752f4fa60c9be9976cd16bc5bd2b4a704c5b"
       },
       "files": {
         "index.html": "2af0ea98e2200d3e26784ace94c33424a367f08b",
-        "rss.xml": "5a0dec02d2c723b7171817f2b2a57892ab1b6f39",
-        "articles/wolf-whistle/index.html": "b5527293d0741859b1b23b2154ef659012a73de6",
+        "rss.xml": "936ff0b97e77d736163124c5f4d455cfa7b843bd",
+        "articles/wolf-whistle/index.html": "f92c1bbb7c7dcf53e00e1f52328efced03121614",
         "assets/wolf-whistle.jpg": "da109467e686e4830c52edccd11bf84061d72e8d"
       },
-      "bundle": ".github/editions-series-136-182-165-139.xz",
-      "snapshot": "8b7a41cadb1f2b77cf6810fd16da8cd887ea6ae5"
+      "bundle": ".github/editions-2026-12-25-subscribe.xz",
+      "snapshot": "b09d086920b8b9c7ce2b443d4f1cfb3704579c60"
     },
     {
       "slug": "pharmacy-cola",
       "at": "2026-12-27T00:00:00+03:00",
       "prior": {
         "index.html": "2af0ea98e2200d3e26784ace94c33424a367f08b",
-        "rss.xml": "5a0dec02d2c723b7171817f2b2a57892ab1b6f39"
+        "rss.xml": "936ff0b97e77d736163124c5f4d455cfa7b843bd"
       },
       "files": {
         "index.html": "a5d2729e06004b9019775fe446d487bfa8a7758c",
-        "rss.xml": "7320038eb1249e7862029fb5bff52e589015eb20",
-        "articles/pharmacy-cola/index.html": "b530f0a9112b27aaa079ce7f0167b684b4dfb8bd",
+        "rss.xml": "ea610b53eec6fe25b85c94b9c8a8c53746e85ec6",
+        "articles/pharmacy-cola/index.html": "d3dc01aa71cbec3927dfd0eb9fbf1df03c1edfd0",
         "assets/pharmacy-cola.jpg": "ff94d9e217e4611e26f876e40e5f47f48b73f3a7",
         "assets/pharmacy-cola-advert.jpg": "dc00a16ab769caba703a1fdde5990d5b297b0452"
       },
-      "bundle": ".github/editions-series-136-182-165-139.xz",
-      "snapshot": "8b7a41cadb1f2b77cf6810fd16da8cd887ea6ae5"
+      "bundle": ".github/editions-2026-12-25-subscribe.xz",
+      "snapshot": "b09d086920b8b9c7ce2b443d4f1cfb3704579c60"
     }
   ]
 }

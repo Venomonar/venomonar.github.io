@@ -73,6 +73,10 @@ def fetch(path):
 
 def check_publication(slugs):
     try:
+        expected = {
+            item.findtext("link"): item.findtext(ENCODED, "")
+            for item in ElementTree.parse("rss.xml").findall("./channel/item")
+        }
         items = ElementTree.fromstring(fetch("rss.xml")).findall("./channel/item")
         for slug in slugs:
             link = f"{SITE}/articles/{slug}/"
@@ -81,9 +85,10 @@ def check_publication(slugs):
             if item is None:
                 return False
             text = item.findtext(ENCODED, "")
-            if cover not in text or "https://t.me/shelknulo27" not in text:
+            if cover not in text or text != expected.get(link):
                 return False
-            if not fetch(f"articles/{slug}/") or not fetch(f"assets/{slug}.jpg").startswith(b"\xff\xd8"):
+            page = f"articles/{slug}/index.html"
+            if fetch(page) != Path(page).read_bytes() or not fetch(f"assets/{slug}.jpg").startswith(b"\xff\xd8"):
                 return False
     except (OSError, URLError, ElementTree.ParseError):
         return False
