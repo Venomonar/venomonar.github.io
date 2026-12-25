@@ -562,6 +562,71 @@
       },
       "bundle": ".github/editions-series-143-174-163-153.xz",
       "snapshot": "bb4675caafa7e9c8c49b9c9b8a0a8eb8c5a10d70"
+    },
+    {
+      "slug": "rossiya-chocolate",
+      "at": "2026-12-26T06:00:00+03:00",
+      "prior": {
+        "index.html": "7cd219c258967cd39df73b02d156830ab7634659",
+        "rss.xml": "958a83c4a49862e72b7fc9681da2dbee604a1c03"
+      },
+      "files": {
+        "index.html": "012ef70c53fba1eba351516dbd5a012fffe25b5b",
+        "rss.xml": "4d4396e1222a3f5126052824d0fece72f88c7262",
+        "articles/rossiya-chocolate/index.html": "bb7233c283d235be9c423187f07df8f7ba306f3b",
+        "assets/rossiya-chocolate.jpg": "e114818d736519a1a648a3a806ee2da4d694bfcc"
+      },
+      "bundle": ".github/editions-series-136-182-165-139.xz",
+      "snapshot": "8b7a41cadb1f2b77cf6810fd16da8cd887ea6ae5"
+    },
+    {
+      "slug": "grocery-cards",
+      "at": "2026-12-26T12:00:00+03:00",
+      "prior": {
+        "index.html": "012ef70c53fba1eba351516dbd5a012fffe25b5b",
+        "rss.xml": "4d4396e1222a3f5126052824d0fece72f88c7262"
+      },
+      "files": {
+        "index.html": "887849bc1843207f99facbfdd18b1211cb750960",
+        "rss.xml": "bf3f13e24b7d0ae967bb2e9f7a1cef116519d0a8",
+        "articles/grocery-cards/index.html": "effc5b852f11d0d6f0c4a4a9d43d33b161d4de31",
+        "assets/grocery-cards.jpg": "9e556c8e2ee06758fcc941cfb31baf9deb9c6a2c"
+      },
+      "bundle": ".github/editions-series-136-182-165-139.xz",
+      "snapshot": "8b7a41cadb1f2b77cf6810fd16da8cd887ea6ae5"
+    },
+    {
+      "slug": "wolf-whistle",
+      "at": "2026-12-26T18:00:00+03:00",
+      "prior": {
+        "index.html": "887849bc1843207f99facbfdd18b1211cb750960",
+        "rss.xml": "bf3f13e24b7d0ae967bb2e9f7a1cef116519d0a8"
+      },
+      "files": {
+        "index.html": "2af0ea98e2200d3e26784ace94c33424a367f08b",
+        "rss.xml": "5a0dec02d2c723b7171817f2b2a57892ab1b6f39",
+        "articles/wolf-whistle/index.html": "b5527293d0741859b1b23b2154ef659012a73de6",
+        "assets/wolf-whistle.jpg": "da109467e686e4830c52edccd11bf84061d72e8d"
+      },
+      "bundle": ".github/editions-series-136-182-165-139.xz",
+      "snapshot": "8b7a41cadb1f2b77cf6810fd16da8cd887ea6ae5"
+    },
+    {
+      "slug": "pharmacy-cola",
+      "at": "2026-12-27T00:00:00+03:00",
+      "prior": {
+        "index.html": "2af0ea98e2200d3e26784ace94c33424a367f08b",
+        "rss.xml": "5a0dec02d2c723b7171817f2b2a57892ab1b6f39"
+      },
+      "files": {
+        "index.html": "a5d2729e06004b9019775fe446d487bfa8a7758c",
+        "rss.xml": "7320038eb1249e7862029fb5bff52e589015eb20",
+        "articles/pharmacy-cola/index.html": "b530f0a9112b27aaa079ce7f0167b684b4dfb8bd",
+        "assets/pharmacy-cola.jpg": "ff94d9e217e4611e26f876e40e5f47f48b73f3a7",
+        "assets/pharmacy-cola-advert.jpg": "dc00a16ab769caba703a1fdde5990d5b297b0452"
+      },
+      "bundle": ".github/editions-series-136-182-165-139.xz",
+      "snapshot": "8b7a41cadb1f2b77cf6810fd16da8cd887ea6ae5"
     }
   ]
 }
