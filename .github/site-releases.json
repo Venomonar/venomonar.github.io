@@ -627,6 +627,72 @@
       },
       "bundle": ".github/editions-2026-12-25-subscribe.xz",
       "snapshot": "b09d086920b8b9c7ce2b443d4f1cfb3704579c60"
+    },
+    {
+      "slug": "soviet-carpets",
+      "at": "2026-12-27T06:00:00+03:00",
+      "prior": {
+        "index.html": "a5d2729e06004b9019775fe446d487bfa8a7758c",
+        "rss.xml": "ea610b53eec6fe25b85c94b9c8a8c53746e85ec6"
+      },
+      "files": {
+        "index.html": "f0a63915ff49d6e8c7a99c96c29d3947141f4dc5",
+        "rss.xml": "911ae84d0b72143c883a43e590f2555fe98890a6",
+        "articles/soviet-carpets/index.html": "c93d9195a9a733177da38e7f16559f7854013c07",
+        "assets/soviet-carpets.jpg": "3526b49b62be87fb4866f4fc16f1bf168bb72d22",
+        "assets/soviet-carpets-table.jpg": "81274162a8f6571ec4a97f3b0cffa5f1891c4966"
+      },
+      "bundle": ".github/editions-series-151-177-170-152.xz",
+      "snapshot": "42b52cd3702cdea2e246081967a97363f19ddcd5"
+    },
+    {
+      "slug": "svetofor-cost",
+      "at": "2026-12-27T12:00:00+03:00",
+      "prior": {
+        "index.html": "f0a63915ff49d6e8c7a99c96c29d3947141f4dc5",
+        "rss.xml": "911ae84d0b72143c883a43e590f2555fe98890a6"
+      },
+      "files": {
+        "index.html": "41ffd3225a3e6833cb2de078e15ddb23c835c0c5",
+        "rss.xml": "bd76aac1f2e5a6e12e28c8502a8cbbb5b8144c0e",
+        "articles/svetofor-cost/index.html": "0329c0693abd5d97c148b9ba74d60fbd6419de5e",
+        "assets/svetofor-cost.jpg": "310457cb635c5c31cd8adada6edc3e4efc1ba4cc"
+      },
+      "bundle": ".github/editions-series-151-177-170-152.xz",
+      "snapshot": "42b52cd3702cdea2e246081967a97363f19ddcd5"
+    },
+    {
+      "slug": "baba-yaga-flight",
+      "at": "2026-12-27T18:00:00+03:00",
+      "prior": {
+        "index.html": "41ffd3225a3e6833cb2de078e15ddb23c835c0c5",
+        "rss.xml": "bd76aac1f2e5a6e12e28c8502a8cbbb5b8144c0e"
+      },
+      "files": {
+        "index.html": "fcf7b57a45c3da5ab24cc8d2a6cfda4c75e423a4",
+        "rss.xml": "b4972657ef13bd76c25818fb7594c4600ba7af2d",
+        "articles/baba-yaga-flight/index.html": "4ffe36e009e94ecf37cfb7e786e5d5ada92ac634",
+        "assets/baba-yaga-flight.jpg": "acfb077eeb1f0ef74a0f343394fabd3b71ba6780",
+        "assets/baba-yaga-flight-mask.jpg": "fb00d8cce22a249d703e41eb97bc3ef1381c5b25"
+      },
+      "bundle": ".github/editions-series-151-177-170-152.xz",
+      "snapshot": "42b52cd3702cdea2e246081967a97363f19ddcd5"
+    },
+    {
+      "slug": "painted-stairs",
+      "at": "2026-12-28T00:00:00+03:00",
+      "prior": {
+        "index.html": "fcf7b57a45c3da5ab24cc8d2a6cfda4c75e423a4",
+        "rss.xml": "b4972657ef13bd76c25818fb7594c4600ba7af2d"
+      },
+      "files": {
+        "index.html": "23d8600bf2f4b04ee153da8bbd2d871b432956a3",
+        "rss.xml": "4ad4dc09a6eccbeb041d28e4a531e76ae2ad74c6",
+        "articles/painted-stairs/index.html": "1490a3ec92ada5122a0c165f8c630f60721d760b",
+        "assets/painted-stairs.jpg": "e722adefa6f0130a5642bc54a66234ef41cd973d"
+      },
+      "bundle": ".github/editions-series-151-177-170-152.xz",
+      "snapshot": "42b52cd3702cdea2e246081967a97363f19ddcd5"
     }
   ]
 }
