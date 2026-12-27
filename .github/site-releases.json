@@ -693,6 +693,73 @@
       },
       "bundle": ".github/editions-series-151-177-170-152.xz",
       "snapshot": "42b52cd3702cdea2e246081967a97363f19ddcd5"
+    },
+    {
+      "slug": "birds-milk",
+      "at": "2026-12-28T06:00:00+03:00",
+      "prior": {
+        "index.html": "23d8600bf2f4b04ee153da8bbd2d871b432956a3",
+        "rss.xml": "4ad4dc09a6eccbeb041d28e4a531e76ae2ad74c6"
+      },
+      "files": {
+        "index.html": "39e8698f1f2c4eee1f6e666d229d94448175352b",
+        "rss.xml": "997d5aa80fd5b2e1cfe2578d5317573270802f87",
+        "articles/birds-milk/index.html": "103d353207fda9cc805df10ef0a25adfe7b4c0c8",
+        "assets/birds-milk.jpg": "7c08a46eaf29da02640540f294ed009759751504"
+      },
+      "bundle": ".github/editions-series-146-178-164-157.xz",
+      "snapshot": "1ad22a084f410c710b78cab14ba10ad34747cfa7"
+    },
+    {
+      "slug": "private-label-food",
+      "at": "2026-12-28T12:00:00+03:00",
+      "prior": {
+        "index.html": "39e8698f1f2c4eee1f6e666d229d94448175352b",
+        "rss.xml": "997d5aa80fd5b2e1cfe2578d5317573270802f87"
+      },
+      "files": {
+        "index.html": "235dfd533cfe51950cf85d615ebf0c2d01ea96dd",
+        "rss.xml": "f23b4233eaa51cb33fa817a930a45ddf9f861ae2",
+        "articles/private-label-food/index.html": "de40e003d34543fc50845636ff684e936ab56013",
+        "assets/private-label-food.jpg": "c6736e66abf9b626abfa5e79cd3c29132a56a3b4",
+        "assets/private-label-food-mark.jpg": "aebd2ae414475804136eaa85ee960be6dcc69a21"
+      },
+      "bundle": ".github/editions-series-146-178-164-157.xz",
+      "snapshot": "1ad22a084f410c710b78cab14ba10ad34747cfa7"
+    },
+    {
+      "slug": "uncle-fyodor",
+      "at": "2026-12-28T18:00:00+03:00",
+      "prior": {
+        "index.html": "235dfd533cfe51950cf85d615ebf0c2d01ea96dd",
+        "rss.xml": "f23b4233eaa51cb33fa817a930a45ddf9f861ae2"
+      },
+      "files": {
+        "index.html": "1f572a05abe23f9f2e8e372ebebe76c5db5ae0c8",
+        "rss.xml": "62ecf2f2f48f655ec7a35eec8303cede0d2e71b1",
+        "articles/uncle-fyodor/index.html": "8993af793bdcdff2a281263df5c39e40d733eb4f",
+        "assets/uncle-fyodor.jpg": "0c1d6ecf6e64216b24c12bca0aa65999be597c60",
+        "assets/uncle-fyodor-frames.jpg": "9ececc4b32c11c136aeb37796f6f183f4a2ebe0c"
+      },
+      "bundle": ".github/editions-series-146-178-164-157.xz",
+      "snapshot": "1ad22a084f410c710b78cab14ba10ad34747cfa7"
+    },
+    {
+      "slug": "volga-salaries",
+      "at": "2026-12-29T00:00:00+03:00",
+      "prior": {
+        "index.html": "1f572a05abe23f9f2e8e372ebebe76c5db5ae0c8",
+        "rss.xml": "62ecf2f2f48f655ec7a35eec8303cede0d2e71b1"
+      },
+      "files": {
+        "index.html": "0d1a696c753044024d091a82793825d07d4bf355",
+        "rss.xml": "64ff128c875d8923e6e0b2dad405fe323459f1ab",
+        "articles/volga-salaries/index.html": "2f364468b21d01b67a74e83cb5055744c3d0e43b",
+        "assets/volga-salaries.jpg": "ca5de30bdbd77d3675c9c052ca8a5445419ed514",
+        "assets/volga-salaries-old.jpg": "a63bb4768043c3610e398f9255f5aa5dc14e8548"
+      },
+      "bundle": ".github/editions-series-146-178-164-157.xz",
+      "snapshot": "1ad22a084f410c710b78cab14ba10ad34747cfa7"
     }
   ]
 }
