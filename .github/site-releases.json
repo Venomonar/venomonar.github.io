@@ -760,6 +760,72 @@
       },
       "bundle": ".github/editions-series-146-178-164-157.xz",
       "snapshot": "1ad22a084f410c710b78cab14ba10ad34747cfa7"
+    },
+    {
+      "slug": "milk-triangle",
+      "at": "2026-12-29T06:00:00+03:00",
+      "prior": {
+        "index.html": "0d1a696c753044024d091a82793825d07d4bf355",
+        "rss.xml": "64ff128c875d8923e6e0b2dad405fe323459f1ab"
+      },
+      "files": {
+        "index.html": "2ad032ba736429112a3da8a4207454931ed93971",
+        "rss.xml": "7d10550f54d7105f616921f6b6d2ed9e6b8214fa",
+        "articles/milk-triangle/index.html": "9f0997716a07794b51e7c72bec7f5c456fbaee6b",
+        "assets/milk-triangle.jpg": "8ca175cf8558263c53da0ab61396f0ab7c2913ef",
+        "assets/milk-triangle-packet.jpg": "f23380fd7da279134ec1a9f089c24db9fbd1e6b5"
+      },
+      "bundle": ".github/editions-series-161-180-168-159.xz",
+      "snapshot": "4b8ad1a1e3975de8b85e30dc8921d8be8b20db92"
+    },
+    {
+      "slug": "banknote-cost",
+      "at": "2026-12-29T12:00:00+03:00",
+      "prior": {
+        "index.html": "2ad032ba736429112a3da8a4207454931ed93971",
+        "rss.xml": "7d10550f54d7105f616921f6b6d2ed9e6b8214fa"
+      },
+      "files": {
+        "index.html": "8a72cbdd471aca5ecbb6ee69e541b3000b37ad19",
+        "rss.xml": "e669859bae2ffe123ea66a8386f9c23becb4dee4",
+        "articles/banknote-cost/index.html": "d60ad9c5ff6f94f0c3aa1f6eba718b17042a4742",
+        "assets/banknote-cost.jpg": "c8ef9e552d4e24bbc1fadbf9d0a9ac4ce5dc32d5",
+        "assets/banknote-cost-tram.jpg": "7aed0e00d0cd6e9186abbdb56276014a15f23f17"
+      },
+      "bundle": ".github/editions-series-161-180-168-159.xz",
+      "snapshot": "4b8ad1a1e3975de8b85e30dc8921d8be8b20db92"
+    },
+    {
+      "slug": "diamond-arm-cut",
+      "at": "2026-12-29T18:00:00+03:00",
+      "prior": {
+        "index.html": "8a72cbdd471aca5ecbb6ee69e541b3000b37ad19",
+        "rss.xml": "e669859bae2ffe123ea66a8386f9c23becb4dee4"
+      },
+      "files": {
+        "index.html": "9ed34ec29806490d6e76d9f52032a91c838b10c1",
+        "rss.xml": "736ae6e8113c3d54f6566058d57e20f57c0e2db7",
+        "articles/diamond-arm-cut/index.html": "b5a42ff6bbe811cf385071f7ee22b66b4551982d",
+        "assets/diamond-arm-cut.jpg": "727baf415dc20a6eca91073bf6eb49e9c10b6a13"
+      },
+      "bundle": ".github/editions-series-161-180-168-159.xz",
+      "snapshot": "4b8ad1a1e3975de8b85e30dc8921d8be8b20db92"
+    },
+    {
+      "slug": "car-static",
+      "at": "2026-12-30T00:00:00+03:00",
+      "prior": {
+        "index.html": "9ed34ec29806490d6e76d9f52032a91c838b10c1",
+        "rss.xml": "736ae6e8113c3d54f6566058d57e20f57c0e2db7"
+      },
+      "files": {
+        "index.html": "caaae298de2158a2508709b2f3836b3ddefcb82b",
+        "rss.xml": "9a57f088a87f8ed66c196e5ccacc0beb687432b8",
+        "articles/car-static/index.html": "63783cb574b23afc553708b1e9415b549bb80c59",
+        "assets/car-static.jpg": "1bbcb3474a515adf3479624d0390912850293285"
+      },
+      "bundle": ".github/editions-series-161-180-168-159.xz",
+      "snapshot": "4b8ad1a1e3975de8b85e30dc8921d8be8b20db92"
     }
   ]
 }
