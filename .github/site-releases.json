@@ -892,6 +892,72 @@
       },
       "bundle": ".github/editions-series-144-198-171-158.xz",
       "snapshot": "119fdc7221d88bea026097f82dfcc013525a8584"
+    },
+    {
+      "slug": "vkusno-logo",
+      "at": "2026-12-31T06:00:00+03:00",
+      "prior": {
+        "index.html": "02e60f8857670aea3cd41214fc1e3f48cbf573bd",
+        "rss.xml": "452b037deb0122930f2ed2a04b19b081621cfaf9"
+      },
+      "files": {
+        "index.html": "07aca4d6ce355f4cad0bea9b00ec7d63a4f3c4de",
+        "rss.xml": "4000ce12a0c2eaf4a6c5a5e9443c8282a07cb8b4",
+        "articles/vkusno-logo/index.html": "18942d51914590b79bf65329b394636c3863aac8",
+        "assets/vkusno-logo.jpg": "a34797e6c18f8a495271cfad231190970cd38114",
+        "assets/vkusno-logo-logo.jpg": "ef2886433807dc7a8e3fa2a3c849bf4f4d714f3f"
+      },
+      "bundle": ".github/editions-series-149-200-172-155.xz",
+      "snapshot": "4ad19094d87b889532d1cb5ad47beb06ee4b0486"
+    },
+    {
+      "slug": "midnight-wish",
+      "at": "2026-12-31T12:00:00+03:00",
+      "prior": {
+        "index.html": "07aca4d6ce355f4cad0bea9b00ec7d63a4f3c4de",
+        "rss.xml": "4000ce12a0c2eaf4a6c5a5e9443c8282a07cb8b4"
+      },
+      "files": {
+        "index.html": "fe7c7ee69cef5c3a75d4dd0857b03713cd2f9c84",
+        "rss.xml": "f6831680c7f5c1f620b3a092bec7ed9592abc926",
+        "articles/midnight-wish/index.html": "92f038a5b82880b142af3631513f47dcb9fc0c2e",
+        "assets/midnight-wish.jpg": "8dea0f6868bac6017288cc16e9925876d436bece"
+      },
+      "bundle": ".github/editions-series-149-200-172-155.xz",
+      "snapshot": "4ad19094d87b889532d1cb5ad47beb06ee4b0486"
+    },
+    {
+      "slug": "cheburashka-japan",
+      "at": "2026-12-31T18:00:00+03:00",
+      "prior": {
+        "index.html": "fe7c7ee69cef5c3a75d4dd0857b03713cd2f9c84",
+        "rss.xml": "f6831680c7f5c1f620b3a092bec7ed9592abc926"
+      },
+      "files": {
+        "index.html": "1f0676e69c1eb34825307c265ee4d716a3457428",
+        "rss.xml": "4f8bc734f9ca7fefae6beb6d4b65c8cf5208b4a3",
+        "articles/cheburashka-japan/index.html": "3f483c365abde51c682d033ea92f8aab6a4e1e2c",
+        "assets/cheburashka-japan.jpg": "1084e9e84afd439699beb021651b03e6957d7580"
+      },
+      "bundle": ".github/editions-series-149-200-172-155.xz",
+      "snapshot": "4ad19094d87b889532d1cb5ad47beb06ee4b0486"
+    },
+    {
+      "slug": "tv-doily",
+      "at": "2027-01-01T00:00:00+03:00",
+      "prior": {
+        "index.html": "1f0676e69c1eb34825307c265ee4d716a3457428",
+        "rss.xml": "4f8bc734f9ca7fefae6beb6d4b65c8cf5208b4a3"
+      },
+      "files": {
+        "index.html": "284ff479704db5f7cc34f8211064307a8758315a",
+        "rss.xml": "c01823662a2a554efce782421fa9638f5e5f2b7f",
+        "articles/tv-doily/index.html": "8e56f4a3c6e32a6ea85a6d6b5f969d70db1081e9",
+        "assets/tv-doily.jpg": "833cb751c5b01b6bbb59627fda7e3cd979fe5948",
+        "assets/tv-doily-lid.jpg": "ea3db66d4fa39c3d3feb98af78bd24678909ac7c"
+      },
+      "bundle": ".github/editions-series-149-200-172-155.xz",
+      "snapshot": "4ad19094d87b889532d1cb5ad47beb06ee4b0486"
     }
   ]
 }
