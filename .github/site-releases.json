@@ -1025,6 +1025,72 @@
       },
       "bundle": ".github/editions-series-147-169-192-162.xz",
       "snapshot": "dc70611f53a43fe7ffa66bb56241676c2e30a648"
+    },
+    {
+      "slug": "yupi-zuko",
+      "at": "2027-01-02T06:00:00+03:00",
+      "prior": {
+        "index.html": "ce88e207fb98f1407d6b01d3db7fce45d869e3fd",
+        "rss.xml": "857f63c0b21ef76e15c37edb5eb7cfaddf916b60"
+      },
+      "files": {
+        "index.html": "5c86116530253c166f1c625dcaebfd0de8f92033",
+        "rss.xml": "fd79e69b62d559391860d0042b505815af4fec8e",
+        "articles/yupi-zuko/index.html": "529fa5424187299014db6a1d47599ac422cf2277",
+        "assets/yupi-zuko.jpg": "e940f10c01dfbf804797c208ba80554a54ce08f5"
+      },
+      "bundle": ".github/editions-series-145-160-183-140.xz",
+      "snapshot": "c450fd843fbcd8b85f0b0578f157f064edc20340"
+    },
+    {
+      "slug": "electronics-stores",
+      "at": "2027-01-02T12:00:00+03:00",
+      "prior": {
+        "index.html": "5c86116530253c166f1c625dcaebfd0de8f92033",
+        "rss.xml": "fd79e69b62d559391860d0042b505815af4fec8e"
+      },
+      "files": {
+        "index.html": "ab7f87a317102c0fe104e049c2380f5975d99997",
+        "rss.xml": "23923bf0130aa86c054d7326b69cbbd7d22815eb",
+        "articles/electronics-stores/index.html": "8e3580f9a9217ccf4ca64f842c1495d9ebf65177",
+        "assets/electronics-stores.jpg": "8bd35cbad2b7ce992374f79fcf3ae6f50bc981aa",
+        "assets/electronics-stores-site.jpg": "317ea7af2fefdbaf90d20ddbb6e2b77645390785"
+      },
+      "bundle": ".github/editions-series-145-160-183-140.xz",
+      "snapshot": "c450fd843fbcd8b85f0b0578f157f064edc20340"
+    },
+    {
+      "slug": "chatbot-lottery",
+      "at": "2027-01-02T18:00:00+03:00",
+      "prior": {
+        "index.html": "ab7f87a317102c0fe104e049c2380f5975d99997",
+        "rss.xml": "23923bf0130aa86c054d7326b69cbbd7d22815eb"
+      },
+      "files": {
+        "index.html": "1ad1d4d3a87666f8afeed4653ea899a66cb32d65",
+        "rss.xml": "fb2558324f6ec5b7db1c89f4731da3d6972b9278",
+        "articles/chatbot-lottery/index.html": "409c0b15e90e01f04b2fe8bdf685b6155f160fcc",
+        "assets/chatbot-lottery.jpg": "480f0071ce53b4b813aa51c8b81334d6a60e1b33"
+      },
+      "bundle": ".github/editions-series-145-160-183-140.xz",
+      "snapshot": "c450fd843fbcd8b85f0b0578f157f064edc20340"
+    },
+    {
+      "slug": "ice-cream-numbers",
+      "at": "2027-01-03T00:00:00+03:00",
+      "prior": {
+        "index.html": "1ad1d4d3a87666f8afeed4653ea899a66cb32d65",
+        "rss.xml": "fb2558324f6ec5b7db1c89f4731da3d6972b9278"
+      },
+      "files": {
+        "index.html": "038b42f108e3ecb9a53b54a5c4e2019e15e2f587",
+        "rss.xml": "b741858669033b4533e607e0777c9e9f7acd0bf4",
+        "articles/ice-cream-numbers/index.html": "c9a4714d312bdd06c9e040a5ed518074233eb008",
+        "assets/ice-cream-numbers.jpg": "62643d1b79d0f13609f3298093b8468f95f4f703",
+        "assets/ice-cream-numbers-label.jpg": "aef6df058510b6b3b434862add17a619465a310f"
+      },
+      "bundle": ".github/editions-series-145-160-183-140.xz",
+      "snapshot": "c450fd843fbcd8b85f0b0578f157f064edc20340"
     }
   ]
 }
