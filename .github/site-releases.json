@@ -1091,6 +1091,23 @@
       },
       "bundle": ".github/editions-series-145-160-183-140.xz",
       "snapshot": "c450fd843fbcd8b85f0b0578f157f064edc20340"
+    },
+    {
+      "slug": "turbo-gum",
+      "at": "2027-01-03T06:00:00+03:00",
+      "prior": {
+        "index.html": "038b42f108e3ecb9a53b54a5c4e2019e15e2f587",
+        "rss.xml": "b741858669033b4533e607e0777c9e9f7acd0bf4"
+      },
+      "files": {
+        "index.html": "0b9601ed874f7ab61eacd259743f832b3ccab2c7",
+        "rss.xml": "cb9933d99643a1153194e8d9d2994e348326a76b",
+        "articles/turbo-gum/index.html": "329f300d841e97f3f535b3533ad845f54e9e905d",
+        "assets/turbo-gum.jpg": "97043969d4b673250c770430c2d25ae80a0ca578",
+        "assets/turbo-gum-gum.jpg": "b4392d8f95a842125dbdbb14fb1aec7a79c27b0d"
+      },
+      "bundle": ".github/editions-series-142.xz",
+      "snapshot": "42ab5199029460c38c907fc3ef6fe1b225dc9994"
     }
   ]
 }
